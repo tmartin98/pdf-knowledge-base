@@ -1,0 +1,37 @@
+[project]
+name = "pdf-knowledge-base"
+version = "0.1.0"
+description = "Upload PDFs and ask questions about them in a chat, with sourced answers"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.14.0",
+    "av<19", # faster-whisper 1.2.1 passes metadata_errors to av.open, which av 19 removed
+    "chromadb>=1.5.9",
+    "fastapi>=0.165.0",
+    "fastembed>=0.9.1",
+    "faster-whisper>=1.2.1",
+    "gradio>=6.32.0",
+    "httpx>=0.29.0",
+    "piper-tts>=1.8.0",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "rank-bm25>=0.2.2",
+    "uvicorn>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "fpdf2>=2.9.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "UP"]
