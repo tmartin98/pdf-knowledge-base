@@ -54,7 +54,6 @@ A felület mellett REST API is van: a `POST /api/documents` fogadja a PDF-eket, 
 | Felolvasás | Piper, magyar és angol hang | helyben |
 | Felület és API | Gradio, FastAPI | helyben |
 
-A fejlesztés Claude Code-dal (Claude Opus 5.5) készült. A tervet, a kódot és a teszteket az AI írta, a döntéseket és az ellenőrzést én végeztem; hogy ez hogyan zajlott, a `docs/ai/prompts.md`-ben látszik.
 
 ## Ismert korlátok
 
